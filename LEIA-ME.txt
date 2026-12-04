@@ -17,3 +17,6 @@ RECURSOS:
 - Histórico por veículo e geral
 - Resumo de gastos e pendências
 - Exportação/importação de backup JSON
+
+ATUALIZAÇÃO PARA INSTALAÇÃO:
+Esta versão inclui ícones 192x192 e 512x512 no manifesto para melhorar o reconhecimento como PWA instalável pelo Chrome Android.
